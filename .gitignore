@@ -1,0 +1,4 @@
+node_modules/
+.openfilm/
+.DS_Store
+*.log
